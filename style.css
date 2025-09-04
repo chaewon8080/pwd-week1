@@ -1,0 +1,349 @@
+/* style.css */
+html {
+  scroll-behavior: smooth; /*href 순간이동이 아니라 scroll이동을 자동으로 애니메이션 처리하라는 신호*/
+}
+
+
+body {
+    margin: 0;
+    font-family: Jua, sans-serif;
+    scroll-behavior: smooth;
+     background-color: #d5d4d4;
+}
+
+/* 헤더 */
+header {
+    display: flex; /*헤더 안의 자식 요소(.logo, nav)들이 **한 줄(row)**로 나란히 배치돼요.*/
+    justify-content: space-between; /*좌우 끝으로 벌려서 logo는 왼쪽, 메뉴는 오른쪽에 위치*/
+    align-items: center;
+    padding: 20px 30px;
+    background-color: #f8f8f8;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+    box-sizing: border-box; /*레이아웃 계산이 직관적이 됨 → padding과 border 때문에 요소가 커지는 문제 예방*/
+}
+
+.jua-regular {
+  font-family: "Jua", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/* 제목 */
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    white-space: nowrap; /*줄 바꿈 방지*/
+}
+
+/* 메뉴 */
+nav ul {
+    list-style: none; /*원래 리스트 점 제거*/
+    display: flex;
+    gap: 20px; /*20px 간격으로 갭*/
+    margin: 0;
+    padding: 0;
+    flex-shrink: 0; /*폭이 줄어들어도 메뉴 아이템이 줄어들지 않게 함*/
+    
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-size: 20px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover { /*마우스 올리면 변하게 하는 태그*/
+    color: #007BFF;
+}
+
+/* 섹션 */
+section {
+    height: 100vh;
+    display: flex;
+    font-size: 36px;
+}
+
+
+
+
+/* 홈 섹션 */
+#home {
+    display: flex;
+    flex-direction: column; /*flex아이템들이 세로 방향으로 쌓임*/
+   
+    align-items: flex-start; /*왼쪽부터 배치*/
+    text-align: left;
+    padding-left: 50px;
+    padding-top: 350px;
+    
+}
+
+#home h1 {
+    font-size: 150px;
+    margin: 0;
+}
+
+#home p {
+    font-size: 36px;
+    margin: 20px 0 40px 0;
+}
+
+/*#home → id가 "home"인 요소를 선택
+
+button → 그 안에 있는 모든 <button> 요소를 선택*/
+
+#home button {
+  font-size: 1.5rem;
+  color: #fafafa;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 2px solid #fafafa;
+  background: #252525;
+  box-shadow: 3px 3px #fafafa;
+  cursor: pointer;
+  margin: 35px 0;
+}
+
+#home button:active {
+  box-shadow: none;
+  transform: translate(3px, 3px);
+}
+
+/* 소개 섹션 */
+#about {
+    display: flex;
+    align-items: flex-start;
+    padding: 50px;
+    gap: 50px;
+    
+}
+
+#about img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+#about div {
+    display: flex;
+    flex-direction: column;
+    font-size: 24px;
+    line-height: 1.5; /*r글자 줄 사이 간격*/
+}
+
+/* 작업물 섹션 */
+#portfolio {
+    display: flex;
+    align-items: flex-start;
+    padding: 50px;
+    gap: 50px;
+    flex-wrap: wrap;
+    margin-bottom: 350px;
+}
+
+#portfolio .work-item img {
+    width: 250px;
+    height: auto;
+    display: block;
+    margin-bottom: 15px;
+}
+
+#portfolio .work-item h1 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+#portfolio .work-item h2 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+}
+
+#portfolio .work-item p {
+    font-size: 24px;
+     line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+/* 기술 섹션 */
+#skills {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 50px;
+    gap: 50px;
+    /* height: auto; 100vh 대신 auto로 변경 , 고정 높이였으면 줄 바꿈해도 겹칠 수 있음. 그래서 height: auto;로 바꾸는 게 좋음*/
+    flex-wrap: wrap; /*아이템이 한줄에 다 들어가지 않으면 자동으로 다음줄로*/
+}
+
+#skills .skill-container {
+    display: flex;
+    gap: 50px;
+    align-items: flex-start;
+}
+
+#skills .skill {
+    text-align: left;
+}
+
+#skills .skill img {
+    width: 250px;
+    height: 250px;
+    margin-bottom: 10px;
+}
+
+#skills .skill h2 {
+    font-size: 1em;
+}
+
+#skills .skill p {
+    font-size: 24px;
+    color: #000000;
+}
+
+
+
+/* Experience Section 전체 */
+#experience {
+    padding: 60px 30px;
+    height: 70vh;
+
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  margin-bottom: 400px;
+  
+}
+
+/* 각 카드 */
+.experience-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* 카드 hover 효과 */
+.experience-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* 제목 (경험 이름) */
+.experience-card h2 {
+  font-size: 1.3rem;
+  color: #111827; /* 진한 회색 */
+  margin-bottom: 8px;
+}
+
+/* 날짜 스타일 */
+.experience-card p:first-of-type {
+  color: #6b7280; /* 중간 회색 */
+  margin-bottom: 12px;
+  font-size: 0.8rem;
+}
+
+/* 내용 스타일 */
+.experience-card p {
+  margin: 6px 0;
+  color: #374151;
+  line-height: 1.5;
+  font-size: 24px;
+}
+
+#personality {
+  display: flex;
+  flex-direction: column; /* 각 항목을 세로로 쌓음 */
+  gap: 50px;
+  padding: 20px;
+}
+
+.personality-part {
+  display: flex;          /* 버튼과 글씨를 가로로 배치 */
+  align-items: center;    /* 수직 가운데 정렬 */
+  gap: 15px;              /* 버튼과 글씨 사이 간격 */
+}
+
+#personality p{
+    font-size: 24px;
+}
+
+
+#personality button{
+padding: 15px 25px;
+min-width: 250px; /* 최소 버튼 너비 */
+ border: unset;
+ border-radius: 15px;
+ color: #212121;
+ z-index: 1;
+ background: #e8e8e8;
+ position: relative;
+ font-weight: 1000;
+ font-size: 1.5em;
+ -webkit-box-shadow: 4px 8px 19px -3px rgba(0,0,0,0.27);
+ box-shadow: 4px 8px 19px -3px rgba(0,0,0,0.27);
+ transition: all 250ms;
+ overflow: hidden;
+
+}
+
+#personality button::before {
+ content: "";
+ position: absolute;
+ top: 0;
+ left: 0;
+ height: 100%;
+ width: 0;
+ border-radius: 15px;
+ background-color: #212121;
+ z-index: -1;
+ -webkit-box-shadow: 4px 8px 19px -3px rgba(0,0,0,0.27);
+ box-shadow: 4px 8px 19px -3px rgba(0,0,0,0.27);
+ transition: all 250ms
+}
+
+#personality button:hover {
+ color: #e8e8e8;
+}
+
+#personality button:hover::before {
+ width: 100%;
+}
+
+#personality .desc {
+    display: none;
+}
+
+
+
+
+/*hidden이라는 class붙은얘들 전부*/
+.hidden {
+  opacity: 0; /*완전히 투명하게 만들기*/
+  transform: translateY(40px); /* 아래로 위치 이동 */
+  transition: all 1.5s ease-out; /*opacity, transfome등 모든 속성이 변화하면 0.8초안에 변하는걸로하고 ease-out은 변할 때 타이밍 곡선 설정, show라는 class가 붙으면 opacity등이 변하니까 그때 적용됨*/
+}
+
+
+/*show이라는 class붙은얘들 전부*/
+.show {
+  opacity: 1; /*완전히 불투명하게 만들기*/
+  transform: translateY(0); /*원래 자리로 위치 이동*/
+}
+
+
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background: #333;
+    color: white;
+}

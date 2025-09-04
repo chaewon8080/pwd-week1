@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>실전웹서비스개발 1주차</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="logo">About Chaewon</div>
+    <nav>
+        <ul>
+            <li><a href="#home">홈</a></li>
+            <li><a href="#about">소개</a></li>
+            <li><a href="#portfolio">작업물</a></li>
+            <li><a href="#skills">기술</a></li>
+            <li><a href="#experience">경험</a></li>
+            <li><a href="#personality">성격</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hidden">
+    <h1>안녕하세요!</h1>
+    <p id="intro">저는 백엔드 개발자 지망생인 김채원입니다.</p>
+    <button onclick="changeText()">클릭하세요</button>
+</section>
+
+<section id="about" class="hidden">
+    <div>
+        <img src="images/chaewon.png" alt="김채원 사진">
+    </div>
+    <div>
+        <p><strong>이름:</strong> 김채원</p>
+        <p><strong>학력:</strong> 아주대학교 디지털 미디어학과 재학</p>
+        <p><strong>MBTI:</strong> ISFJ</p>
+        <p><strong>이메일:</strong> cw90210@ajou.ac.kr</p>
+        <p><strong>GitHub:</strong> <a href ="https://github.com/chaewon8080">https://github.com/chaewon8080</a></p>
+        <p><strong>수업에 임할 각오:</strong> 저는 백엔드 개발자를 지망하며, 서버, 데이터베이스, AI, 배포 등 다양한 기술을 깊이 있게 학습하고 싶습니다.
+수업에 적극적으로 참여하여 이러한 기술 역량을 키우고, 나아가 포트폴리오 제작에 실질적인 도움을 주고자 합니다.
+
+또한 백엔드 개발자로서의 전문성을 갖추는 동시에, 웹 서비스 기획, UI 디자인, 프론트엔드 기술까지 폭넓게 이해하는 것이 중요하다고 생각합니다.
+따라서 기획과 프론트엔드 분야에서도 충분히 학습하여 팀 프로젝트와 서비스 개발에 적극적으로 기여하고자 합니다.</p>
+    </div>
+</section>
+
+<section id="portfolio" class="hidden">
+    <div class="work-item">
+        <h1>Wishnest</h1>
+        <img src="images/wishnest.png" alt="Wishnest 이미지">
+        <h2>난임여성들을 위한 디지털 헬스케어 서비스</h2>
+        <p>Wishnest는 난임 여성의 신체적·정서적 건강을 함께 케어하는 디지털 헬스케어 서비스입니다.
+           이 서비스는 난임 여성의 건강과 삶의 질 향상에 초점을 맞추고 있으며 직관적인 UI와 사용자 친화적인 기능으로 쉽게 활용할 수 있습니다.
+이 서비스를 통해 사용자는 난임 관련 병원 정보를 쉽게 검색하고 방문 일정을 편리하게 관리할 수 있습니다.
+또한 공공데이터를 기반으로 필요한 정부 정책 지원을 안내받을 수 있습니다.
+개인의 생리주기, 배란일, 가임기 정보를 캘린더에 기록할 수 있으며 이를 바탕으로 임신 가능성을 확인할 수 있습니다.
+이 뿐만 아니라, AI 기반 맞춤 건강 가이드로 체계적인 관리와 생활 팁을 제공하고, 감정 기록과 건강 정보를 종합하여 심리적 부담을 완화하는 기능도 포함되어 있습니다.
+또한 커뮤니티 기능을 통해 비슷한 경험을 가진 사용자와 정보를 공유하고 지지를 받을 수 있습니다.
+</p>
+        <h2>성과</h2>
+        <p>2025년 울산 공공데이터 활용 창업경진대회 우수상 수상</p>
+
+<a href="https://wishnest.flutterflow.app">Wishnest 사이트로 이동</a>
+    </div>
+</section>
+
+<section id="skills" class="hidden">
+    <div class="skill-container">
+        <div class="skill">
+            <img src="images/spring.png" alt="Spring Framework">
+            <h2>Spring Framework</h2>
+            <p>숙련도</p>
+            <p>★★★☆☆</p>
+        </div>
+        <div class="skill">
+            <img src="images/mysql.png" alt="MySQL">
+            <h2>MySQL</h2>
+            <p>숙련도</p>
+            <p>★★☆☆☆</p>
+        </div>
+        <div class="skill">
+            <img src="images/java.svg" alt="Java">
+            <h2>Java</h2>
+            <p>숙련도</p>
+            <p>★★★☆☆</p>
+        </div>
+    </div>
+</section>
+
+<section id="experience" class="hidden">
+    <div class="experience-card">
+        <h2>카페 아르바이트</h2>
+        <p>(2024.09.03~2025.08.28)</p>
+        <p>고객 응대를 통해 커뮤니케이션 능력을 강화함</p>
+        <p>주문, 재고 관리 경험을 통해 책임감 있게 일하는 법을 배움</p>
+        <p>알바생들끼리 같은 시간에 일하면서 협업능력을 키움</p>
+    </div>
+    <div class="experience-card">
+        <h2>그래픽 디자인 수업 프로젝트</h2>
+        <p>(2022-2학기)</p>
+        <p>Adobe Illustrator의 사용 방법을 익힘</p>
+        <p>"고양시" 도시 로고 디자인을 통해 로고 제작 경험을 쌓음</p>
+        <p>팀원들과의 소통을 통해 협업 능력을 키움</p>
+    </div>
+     <div class="experience-card">
+        <h2>인공지능입문 수업 프로젝트</h2>
+        <p>(2023-1학기)</p>
+        <p>AI 기반 주차장 추천 앱 서비스 기획</p>
+        <p>팀장을 맡아 팀원들을 책임지고 이끔</p>
+        <p>AI 관련 알고리즘(CNN) 학습</p>
+    </div>
+
+
+
+</section>
+<section id="personality" class="hidden">
+   
+    <div class="personality-part">
+        <button>침착함</button>
+        <p class="desc">어떤 일이 닥치든 당황하지 않고 침착하게 처리할 수 있어 효율적인 의사결정을 내리는 데 도움을 줌. 또한 위기상황에도 평점심을 유지할 수 있어 스트레스 관리에 탁월함.</p>
+
+    </div>
+     <div class="personality-part">
+        <button>끈기</button>
+        <p class="desc">과제나, 장기 프로젝트를 진행하던 도중 어려움이 생겨도 포기하지 않고 끝까지 완수해냄. 만약 실패를 하더라도 좌절하지 않고 개선할 점을 모색한 뒤 다시 도전함.</p>
+    </div>
+     <div class="personality-part">
+        <button>배려심</button>
+        <p class="desc">다른 사람들의 각기 다른 입장들을 이해하고 도움을 주려는 마음이 큼. 팀 활동을 할 때에도 자신의 의견만을 앞세우지 않고 다른 사람들의 의견을 존중함.</p>
+    </div>
+    <p>각 버튼을 눌러보세요.</p>
+
+
+
+
+
+</section>
+
+
+
+</body>
+ <footer>
+        <p>&copy; 2025 PWD Week 1</p>
+    </footer>
+    
+    <script src="script.js"></script>
+
+
+
+</html>
